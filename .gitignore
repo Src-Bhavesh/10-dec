@@ -1,0 +1,26 @@
+# Python virtual environments and bytecode
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Sensitive environment variables
+.env
+
+# Runtime user uploads and generated vector storage
+uploads/*
+!uploads/.gitkeep
+storage/*
+!storage/.gitkeep
+
+# Keep sample PDFs out of git if user drops large private PDFs in pdfs/
+pdfs/*
+
+# Test temporary generated artifacts
+tests/tmp_pdfs/
+
+# OS / editor noise
+.DS_Store
+.vscode/
+.idea/

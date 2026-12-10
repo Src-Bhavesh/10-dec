@@ -1,0 +1,17 @@
+# Core web framework for REST API (Phase 7)
+flask>=3.0.0
+
+# PDF parsing and text extraction (Phase 2)
+pymupdf>=1.24.0
+
+# Local text embeddings (Phase 4)
+sentence-transformers>=3.0.0
+
+# Vector math and local embedding storage (Phases 4 & 5)
+numpy>=1.26.0
+
+# Environment variable loading from .env (Phase 1)
+python-dotenv>=1.0.0
+
+# HTTP client for calling the Gemini LLM REST API (Phase 6)
+requests>=2.31.0

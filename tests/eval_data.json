@@ -1,0 +1,82 @@
+[
+  {
+    "id": "eval_01",
+    "document": "gita",
+    "question": "How can I overcome fear of failure?",
+    "category": "semantic_english",
+    "expected_page": 2,
+    "expected_chapter": 2,
+    "expected_verse": 47,
+    "expected_keywords": ["fruits", "karma", "कर्मण्येवाधिकारस्ते"]
+  },
+  {
+    "id": "eval_02",
+    "document": "gita",
+    "question": "What should I do when I feel confused about my life?",
+    "category": "semantic_english",
+    "expected_page": 1,
+    "expected_chapter": 2,
+    "expected_verse": 7,
+    "expected_keywords": ["confused", "duty", "कार्पण्यदोषोपहतस्वभावः"]
+  },
+  {
+    "id": "eval_03",
+    "document": "gita",
+    "question": "How can I control my anger?",
+    "category": "direct_english",
+    "expected_page": 3,
+    "expected_chapter": 2,
+    "expected_verse": 63,
+    "expected_keywords": ["anger", "delusion", "क्रोधाद्भवति"]
+  },
+  {
+    "id": "eval_04",
+    "document": "gita",
+    "question": "What does Krishna say about attachment?",
+    "category": "direct_english",
+    "expected_page": 3,
+    "expected_chapter": 2,
+    "expected_verse": 62,
+    "expected_keywords": ["attachment", "craving", "ध्यायतो विषयान्पुंसः"]
+  },
+  {
+    "id": "eval_05",
+    "document": "gita",
+    "question": "How can I become more disciplined?",
+    "category": "semantic_english",
+    "expected_page": 4,
+    "expected_chapter": 6,
+    "expected_verse": 35,
+    "expected_keywords": ["restless mind", "practice", "अभ्यासेन"]
+  },
+  {
+    "id": "eval_06",
+    "document": "multilingual",
+    "question": "क्रोध को शांत करने का तरीका क्या है?",
+    "category": "hindi_cross_lingual",
+    "expected_page": 1,
+    "expected_chapter": null,
+    "expected_verse": null,
+    "expected_keywords": ["क्रोध", "गहरी सांस", "Anger"]
+  },
+  {
+    "id": "eval_07",
+    "document": "normal",
+    "question": "Why is testing yourself from memory better than re-reading notes?",
+    "category": "semantic_english",
+    "expected_page": 1,
+    "expected_chapter": null,
+    "expected_verse": null,
+    "expected_keywords": ["Active recall", "neural pathways"]
+  },
+  {
+    "id": "eval_08",
+    "document": "gita",
+    "question": "What is the chemical formula for sulfuric acid?",
+    "category": "out_of_scope",
+    "expected_page": null,
+    "expected_chapter": null,
+    "expected_verse": null,
+    "expected_keywords": []
+  }
+]
